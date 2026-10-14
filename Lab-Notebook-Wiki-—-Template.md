@@ -5,7 +5,9 @@
 * GitHub Wiki URL: 
 * Working Directory: `pwd`
 
-<img width="317" height="206" alt="image" src="https://github.com/user-attachments/assets/a8491971-962b-4960-89aa-1b7363feb8d0"/>" alt="Description of the figure" width="400" align="left">
+
+<img width="317" height="206" alt="image" src="https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72u1XnMseGGgWMrmCAttYfEyBmiii0esgVUXfVWUrGjUjf_KZ3A6BR1Hp8vTh6262pmTnIhs1kMkPbJ8GPdFWQSJMxn9237PiBfUTyxAfICut3TVZUCCZXr5Xg5O0pI2A6yUR-4y0GFQtN4cGgH4MelzHYQdSlEr0uri7B3tBxqI7d6rEcLiA2sx5o3_j0lSLppXxl2XjLW5ppSzCICZezcFjxY67B6kO8yQDvtv=w1280" alt="Description of the figure" width="400" align="left">
+
 
 Summary of Notebook. 
 
