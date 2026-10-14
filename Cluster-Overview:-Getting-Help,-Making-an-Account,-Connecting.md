@@ -122,3 +122,28 @@ Passphrase for key "#######":
 
 Unlike most text editors, the green bar will not flash. This is a security protocol that helps keep you Passphrase extra secret. Make sure the bar is fully green by clicking on it, then type your Passphrase. If you were successful, you will see a big **ROCKY** logo. Now, let's get started with the cluster basics.
 
+# Seeing Activity on the Cluster
+
+
+## Seeing Activity on the Cluster
+
+* Only Isaac and Associated Clusters
+  * `htop -u $USER`: shows everything you are currently running on a given server.
+  * `htop`: shows everything running on a server
+  * Both of these will open up a different panel of a bunch of stats. 
+* Rocky and Isaac
+  * `ps -u $USER -f`
+  * `ps aux | grep "$USER"`: Colorful so better
+
+
+```{bash}
+[dprater6@rockylogin ~]$ ps aux | grep "$USER"
+root     3968445  0.0  0.0 157240 10276 ?        Ss   13:59   0:00 sshd: dprater6 [priv]
+dprater6 3968451  0.0  0.0  89648  9560 ?        Ss   13:59   0:00 /usr/lib/systemd/systemd --user
+dprater6 3968453  0.0  0.0 321068  3172 ?        S    13:59   0:00 (sd-pam)
+dprater6 3968459  0.0  0.0 157240  5788 ?        S    13:59   0:00 sshd: dprater6@pts/5
+dprater6 3968461  0.0  0.0 237548  5532 pts/5    Ss   13:59   0:00 -bash
+dprater6 3970177  0.0  0.0 268636  4120 pts/5    R+   14:06   0:00 ps aux
+dprater6 3970178  0.0  0.0 222012  1196 pts/5    S+   14:06   0:00 grep --color=auto dprater6
+
+```
