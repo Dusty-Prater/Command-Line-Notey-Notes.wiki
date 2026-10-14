@@ -14,7 +14,7 @@ Rocky is a HPC cluster comprised of compute heavy nodes with 40 cores/80 threads
 
 -   Graham Meetings
 
--   Graham Derryberry is the cluster manger. He is more than happy to meet in-person or online to help with anything related to the cluster. You can make many different requests through the website [here](https://graham.nimbios.org/) or make a one-on-one meeting with him [here](https://calendly.com/gderryberry).
+     -   Graham Derryberry is the cluster manger. He is more than happy to meet in-person or online to help with anything related to the cluster. You can make many different requests through the website [here](https://graham.nimbios.org/) or make a one-on-one meeting with him [here](https://calendly.com/gderryberry).
 
 -   Cluster Status
 
