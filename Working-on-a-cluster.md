@@ -1,8 +1,12 @@
-# Getting Help
+# Getting help and cluster-specific documentation
 
 ## Isaac
 
 The High Performance and Scientific Computing (HPSC) group provides robust computational resources for supporting research across the UT campuses. The ISAAC Next Generation (ISAAC-NG) cluster, in production since January 2022, offers a diverse array of compute nodes appropriate for various computational needs.
+* ISAAC Documentation: 
+     * There is some documentation for the cluster on OIT's website. It is a bit dense and often not too helpful. But there are some good things, so it is worth checking [here](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/). 
+     * If you still can't find something, many other universities have more precise or useful documentation about slurm and cluster usage. 
+
 
 ## Rocky
 
@@ -20,7 +24,7 @@ Rocky is a HPC cluster comprised of compute heavy nodes with 40 cores/80 threads
 
     -   You can check the status of the cluster (how many jobs are being run, what cores are being used, etc.) [here](http://rocky-web.nimbios.org/).
 
-## Misc.
+## Miscellaneous resources
 
 ### VS Code
 
@@ -122,8 +126,29 @@ Passphrase for key "#######":
 
 Unlike most text editors, the green bar will not flash. This is a security protocol that helps keep you Passphrase extra secret. Make sure the bar is fully green by clicking on it, then type your Passphrase. If you were successful, you will see a big **ROCKY** logo. Now, let's get started with the cluster basics.
 
-# Seeing Activity on the Cluster
+## SSH aliases and `~/.ssh/config`
 
+Log in slightly faster and no need to DUO as many times. One your terminal (before SSHing anywhere), add to `.ssh/config`. I did have AI help me get this set up. Will document more soon.  
+
+```bash
+Host sphinx 
+	HostName sphinx.ag.utk.edu
+	User NETID
+	ControlMaster auto
+	ControlPath ~/.ssh/socket_%C
+	ControlPersist yes
+Host isaac
+	HostName login.isaac.tennessee.edu
+	User NETID
+	ControlMaster auto
+	ControlPath ~/.ssh/socket_%C
+	ControlPersist yes
+
+```
+# Environment variables and shell context
+
+
+# Environment variables and shell context
 
 ## Seeing Activity on the Cluster
 
@@ -147,3 +172,4 @@ dprater6 3970177  0.0  0.0 268636  4120 pts/5    R+   14:06   0:00 ps aux
 dprater6 3970178  0.0  0.0 222012  1196 pts/5    S+   14:06   0:00 grep --color=auto dprater6
 
 ```
+# `screen` and persistent terminal sessions
