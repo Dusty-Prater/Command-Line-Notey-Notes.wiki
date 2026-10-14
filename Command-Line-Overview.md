@@ -1,0 +1,89 @@
+# Getting Help
+
+## Isaac
+
+The High Performance and Scientific Computing (HPSC) group provides robust computational resources for supporting research across the UT campuses. The ISAAC Next Generation (ISAAC-NG) cluster, in production since January 2022, offers a diverse array of compute nodes appropriate for various computational needs.
+
+## Rocky
+
+Rocky is a HPC cluster comprised of compute heavy nodes with 40 cores/80 threads and 512GB of ram [rocky], memory intensive nodes with 20 cores/40 threads and 768GB of RAM [moose], and a Ceph storage subsystem [quarrel].
+
+-   Cluster Wiki
+
+    -   Rocky has a wikipedia like page that lists most of the information you need to get your scripts up and running. It can be found [here](https://wiki.nimbios.org/Main_Page).
+
+-   Graham Meetings
+
+-   Graham Derryberry is the cluster manger. He is more than happy to meet in-person or online to help with anything related to the cluster. You can make many different requests through the website [here](https://graham.nimbios.org/) or make a one-on-one meeting with him [here](https://calendly.com/gderryberry).
+
+-   Cluster Status
+
+    -   You can check the status of the cluster (how many jobs are being run, what cores are being used, etc.) [here](http://rocky-web.nimbios.org/).
+
+## Misc.
+
+### VS Code
+
+-   If anyone is having problems with VS Code, one of the OIT admins (George Butler, he’s great to work with!) sent this link that might help: <https://code.visualstudio.com/blogs/2019/10/03/remote-ssh-tips-and-tricks#_proxycommand>
+
+You can see your command history with the `history` command.
+
+```{bash}
+    1  ls
+    2  pwd
+    3  ls -a
+    4  cat .bashrc
+    5  export EDITOR='nano -w'
+    6  export EDITOR='nano export EDITOR='nano -w'
+    7  nano -w .bashrc
+    8  ls -al
+    9  man ls
+   10  which ls
+
+```
+
+Get help for a specific command using `man ls`, short for manual.
+
+```{bash}
+LS(1)                          User Commands                          LS(1)
+
+NAME
+       ls - list directory contents
+
+SYNOPSIS
+       ls [OPTION]... [FILE]...
+
+DESCRIPTION
+       List information about the FILEs (the current directory by default).
+       Sort entries alphabetically if none of -cftuvSUX nor --sort is spec‐
+       ified.
+
+       Mandatory  arguments to long options are mandatory for short options
+       too.
+
+       -a, --all
+              do not ignore entries starting with .
+
+       -A, --almost-all
+              do not list implied . and ..
+
+       --author
+              with -l, print the author of each file
+
+       -b, --escape
+              print C-style escapes for nongraphic characters
+
+       --block-size=SIZE
+              with -l, scale  sizes  by  SIZE  when  printing  them;  e.g.,
+              '--block-size=M'; see SIZE format below
+
+       -B, --ignore-backups
+              do not list implied entries ending with ~
+
+       -c     with -lt: sort by, and show, ctime (time of last modification
+              of file status information); with -l: show ctime and sort  by
+              name; otherwise: sort by ctime, newest first
+
+       -C     list entries by columns
+
+```
