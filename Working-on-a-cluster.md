@@ -148,7 +148,7 @@ Host isaac
 # Environment variables and shell context
 
 
-# Environment variables and shell context
+# Monitoring cluster activity
 
 ## Seeing Activity on the Cluster
 
