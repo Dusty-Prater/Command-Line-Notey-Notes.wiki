@@ -5,9 +5,7 @@
 * GitHub Wiki URL: 
 * Working Directory: `pwd`
 
-
-<img width="317" height="206" alt="image" src="
-<img width="1280" height="1082" alt="image" src="https://github.com/user-attachments/assets/a8491971-962b-4960-89aa-1b7363feb8d0" />" alt="Description of the figure" width="400" align="left">
+<img width="317" height="206" alt="image" src="https://github.com/user-attachments/assets/a8491971-962b-4960-89aa-1b7363feb8d0"/>" alt="Description of the figure" width="400" align="left">
 
 Summary of Notebook. 
 
