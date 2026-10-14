@@ -87,3 +87,29 @@ DESCRIPTION
        -C     list entries by columns
 
 ```
+
+# Connecting to the Cluster
+
+## Basic Connections
+
+### Isaac
+
+For the Isaac cluster, as long as you have a registered account, you can log in via `ssh` and then it becomes like logging into any campus computer. Note: you do not have to be on UT property nor have the VPN.
+
+```{bash}
+ssh NETID@login.isaac.utk.edu
+```
+
+### Rocky- Putty
+
+To connect to the cluster you need three things,
+
+-   **Host Name**: This is just your UT ID `@rocky.nimbios.org`
+-   **Private Key**: This is exclusive to Putty (the translator for the cluster to human). When you made your account you had to make a public and a private key.
+-   **Passphrase for the key**: This is a password also chosen at account creation.
+
+With these pieces of information, you can successfully log into Rocky.
+
+First, you need to launch Putty from your computer. It will show a window that is asking for your **Host Name**. For you this is simply `@rocky.nimbios.org`.
+
+![](C:/Users/dusty/OneDrive/Pictures/Screenshots/Putty_1.png)
