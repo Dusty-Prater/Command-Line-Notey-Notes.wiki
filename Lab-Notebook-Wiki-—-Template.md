@@ -6,7 +6,7 @@
 * Working Directory: `pwd`
 
 
-<img width="317" height="206" alt="image" src="https://github.com/user-attachments/assets/70e99bae-1d9e-43d0-85b0-25301bc7f7af" />" alt="Description of the figure" width="400" align="left">
+<img width="317" height="206" alt="image" src="https://github.com/user-attachments/assets/70e99bae-1d9e-43d0-85b0-25301bc7f7af"  alt="Description of the figure" width="400" align="left">
 
 Summary of Notebook. 
 
