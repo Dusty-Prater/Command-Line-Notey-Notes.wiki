@@ -81,6 +81,67 @@ animals.csv  final.txt
 [dprater6@login1 animal-counts]$ ls *.csv
 animals.csv
 ```
+Sometimes, we just want to see the overall file structure of a directory. The `tree` command is very useful for small directories. It displays all the files and subfolders in a given directory. If your directory is too big, just cancel before your screen is overflowed.
+
+```{bash}
+.
+├── epp_622
+├── shell-lesson-data
+│   ├── exercise-data
+│   │   ├── alkanes
+│   │   │   ├── cubane.pdb
+│   │   │   ├── ethane.pdb
+│   │   │   ├── lengths.txt
+│   │   │   ├── methane.pdb
+│   │   │   ├── octane.pdb
+│   │   │   ├── pentane.pdb
+│   │   │   ├── propane.pdb
+│   │   │   └── wc_file.txt
+│   │   ├── animal-counts
+│   │   │   ├── animals.csv
+│   │   │   └── final.txt
+│   │   ├── animals.txt
+│   │   ├── creatures
+│   │   │   ├── basilisk.dat
+│   │   │   ├── minotaur.dat
+│   │   │   ├── notacreature.txt
+│   │   │   └── unicorn.dat
+│   │   ├── numbers.txt
+│   │   └── writing
+│   │       ├── LittleWomen.txt
+│   │       ├── haiku.txt
+│   │       ├── project
+│   │       │   ├── data
+│   │       │   └── results
+│   │       ├── thesis
+│   │       │   └── quotations.txt
+│   │       └── thesis_2
+│   │           ├── draft_version_2.txt
+│   │           └── newfile.txt
+│   └── north-pacific-gyre
+│       ├── NENE01729A.txt
+│       ├── NENE01729B.txt
+│       ├── NENE01736A.txt
+│       ├── NENE01751A.txt
+│       ├── NENE01751B.txt
+│       ├── NENE01812A.txt
+│       ├── NENE01843A.txt
+│       ├── NENE01843B.txt
+│       ├── NENE01971Z.txt
+│       ├── NENE01978A.txt
+│       ├── NENE01978B.txt
+│       ├── NENE02018B.txt
+│       ├── NENE02040A.txt
+│       ├── NENE02040B.txt
+│       ├── NENE02040Z.txt
+│       ├── NENE02043A.txt
+│       ├── NENE02043B.txt
+│       ├── goodiff.sh
+│       ├── goostats.sh
+│       └── temp
+├── shell-lesson-data.zip
+└── test_folder
+```
 
 
 # Creating, copying, moving, renaming, and removing files
