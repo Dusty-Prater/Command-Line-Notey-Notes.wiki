@@ -2,6 +2,22 @@
 
 # Safe file names and project directory layout
 
+## Good names for files and directories
+
+Complicated names of files and directories can make your life painful when working on the command line. Here we provide a few useful tips for the names of your files and directories.
+
+* Only use letters, numbers, and/or underscores `_`. All other characters are designated for different functions. 
+
+* Don't use spaces between words. Instead use `_`
+
+* It is best to use all lower case letters since most operating systems are case insensitive and therefore unable to distinguish between `thesis` and `Thesis` in the same directory.
+
+* You can either make very descriptive file names or simplified names with really good documentation. 
+
+## Directory Layout
+
+When I do any analysis,  I like to have a directory for the project and then two main folders within `raw_data` and `analysis`. Within `analysis`, I number each step of my process so we can keep track of what all we did. 
+
 # Navigation and locations
 
 # Listing files and using wildcards
