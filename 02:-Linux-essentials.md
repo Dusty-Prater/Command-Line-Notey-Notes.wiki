@@ -25,6 +25,12 @@ When I do any analysis,  I like to have a directory for the project and then two
 The `ls` command is used to show what all exists in a given directory. For instance, we can see all the different lab directories or all the files in my directory. Also, note that it lists things in alphabetical order.
 
 ```{bash}
+[dprater6@rockylogin ~]$ ls
+myfolder  testfile.txt
+```
+Note, you can peek into different folders if you use `ls /folder_path`. 
+
+```{bash}
 [dprater6@rockylogin ~]$ ls /projects
 appex         DBlab           gavrilab      mathenylab   salab
 armsworthlab  eeb             gilchristlab  nimbios      suissalab
@@ -33,10 +39,7 @@ bsf           fitzpatricklab  jstratt7      rocky_admin
 budkelab      fordycelab      kivlinlab     rocky_build
 ```
 
-```{bash}
-[dprater6@rockylogin ~]$ ls
-myfolder  testfile.txt
-```
+
 
 ### ls Helpful Hints
 
